@@ -9,6 +9,7 @@ RUN apt-get update \
         ca-certificates \
         curl \
         git \
+        git-lfs \
     && rm -rf /var/lib/apt/lists/*
 
 RUN curl -LsSf "https://astral.sh/uv/${UV_VERSION}/install.sh" \

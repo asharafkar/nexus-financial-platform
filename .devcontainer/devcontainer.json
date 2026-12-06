@@ -9,7 +9,7 @@
   },
   "remoteUser": "vscode",
   "updateRemoteUserUID": true,
-  "postCreateCommand": "uv python install 3.14.10 && uv sync --locked",
+  "postCreateCommand": "git lfs install && uv python install 3.14.10 && uv sync --locked",
   "forwardPorts": [8000],
   "portsAttributes": {
     "8000": {
